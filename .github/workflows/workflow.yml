@@ -20,7 +20,7 @@ concurrency:
 
 env:
   GO127: '1.27.5'
-  GO126: '1.26.11'
+  GO126: '1.26.12'
 
 jobs:
   setup:
