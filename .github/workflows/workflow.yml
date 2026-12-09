@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  GO127: '1.27.4'
+  GO127: '1.27.5'
   GO126: '1.26.11'
 
 jobs:
