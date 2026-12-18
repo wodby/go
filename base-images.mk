@@ -3,8 +3,8 @@
 BASE_IMAGE_REPOSITORY := golang
 BASE_IMAGE_VERSION_SUFFIX := -alpine
 
-BASE_IMAGE_DIGEST_1.26.12-alpine := sha256:d34389256c71ba781b9caf896befc399bc5327885fe91de8d3edf449a6c04b2c
-BASE_IMAGE_DIGEST_1.27.5-alpine := sha256:5f45016684b61f62471a0fb44e9f5db16a4583df2cd2897c8e601123415c124d
+BASE_IMAGE_DIGEST_1.26.12-alpine := sha256:4d2cf55d41880773be5cf6ad35fbdd53d3555d44e476a7892594482eac973bbe
+BASE_IMAGE_DIGEST_1.27.5-alpine := sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa
 
 # Fail before building when a version or variant has no reviewed pin.
 BASE_IMAGE = $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG)@$(or $(BASE_IMAGE_DIGEST_$(BASE_IMAGE_TAG)),$(error No base image digest for $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG); update base-images.mk))
