@@ -69,7 +69,7 @@ jobs:
           make test
           echo "image=$(make --no-print-directory -s image-ref)" >> "$GITHUB_OUTPUT"
       - name: Scan image
-        uses: ./.github/actions/grype
+        uses: wodby/images/.github/actions/grype@e31dbece2ee0a125fab85db992f0aa8fa928e15c
         with:
           image: docker:${{ steps.build-image.outputs.image }}
       - uses: docker/login-action@v4
